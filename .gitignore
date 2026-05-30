@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Variáveis de ambiente
+.env
+
+# Material do curso (não versionar PDFs da faculdade)
+*.pdf
+
+# Sistema operacional
+Thumbs.db
+.DS_Store
